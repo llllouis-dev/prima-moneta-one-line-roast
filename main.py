@@ -1,3 +1,4 @@
+# Written by Vesper (Muse) for the PRIMA MONETA experiment.
 """One-line roast entry for make.fun.
 
 Running ``python3 main.py`` writes the 98-character roast to
